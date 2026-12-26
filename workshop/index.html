@@ -73,10 +73,18 @@ p+p{margin-top:16px}
 .learn-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:44px;align-items:center}
 @media(min-width:900px){.learn-grid{grid-template-columns:1fr 1fr}}
 .topics{list-style:none;margin-top:26px;border-top:1px solid rgba(234,223,196,.2)}
-.topics li{font-family:var(--serif);font-size:clamp(21px,4.6vw,26px);padding:13px 0;border-bottom:1px solid rgba(234,223,196,.2)}
-.topics li em{color:var(--tan)}
-.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:26px}
-.facts .caps{font-size:11px}
+.topics li{font-family:var(--body);font-weight:400;font-size:19px;color:var(--cream);padding:12px 0 12px 34px;position:relative;border-bottom:1px solid rgba(234,223,196,.2)}
+.topics li::before{content:"✓";position:absolute;left:4px;top:11px;color:var(--tan);font-weight:500}
+.band{padding:50px 0;border-top:1px solid rgba(234,223,196,.15);border-bottom:1px solid rgba(234,223,196,.15)}
+.band .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;text-align:center}
+.fact .n{display:block;font-family:var(--serif);font-size:58px;line-height:1;color:var(--cream)}
+.fact .t{display:block;margin-top:8px;font-size:18px;color:var(--soft)}
+.poster1{max-width:460px;margin:46px auto 0}
+.cover{position:absolute;inset:0;border:0;padding:0;background:#000;cursor:pointer}
+.cover img{width:100%;height:100%;object-fit:cover;opacity:.85}
+.play{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;background:rgba(234,223,196,.92)}
+.play::after{content:"";position:absolute;left:34px;top:26px;border-style:solid;border-width:16px 0 16px 26px;border-color:transparent transparent transparent #14110e}
+.cover:hover .play{background:#fff}
 
 /* full-bleed statements */
 .bleed{position:relative;min-height:88vh;display:flex;align-items:flex-end;overflow:hidden;padding:0}
@@ -145,7 +153,10 @@ footer.site a{margin:0 10px}
   <span class="caps">Contact improvisation fundamentals</span>
   <h1><img class="wordmark" src="img/momentum-wordmark.png" alt="Momentum" width="1237" height="702"></h1>
   <div class="video reel">
-   <iframe src="https://www.youtube-nocookie.com/embed/VczUD0vkz5g?rel=0" title="Momentum Contact Fundamentals, Ubud 2025" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+   <button class="cover" type="button" data-yt="l4xso34UvC8" aria-label="Play video: Momentum Contact Fundamentals, Uluwatu 2024">
+    <img src="img/cover-uluwatu.jpg" alt="" loading="lazy" style="object-position:12% 50%">
+    <span class="play" aria-hidden="true"></span>
+   </button>
   </div>
  </div>
 </header>
@@ -170,15 +181,13 @@ footer.site a{margin:0 10px}
    <div class="card">
     <div class="when">Feb 20–21</div>
     <div class="where">Ubud, Bali</div>
-    <p>Saturday and Sunday in Ubud.</p>
+    <p>We're back where it all started. Our first Momentum workshop was in Ubud in 2020.</p>
     <a class="btn" href="https://docs.google.com/forms/d/1s0t_81JmbdxO_oUaGmmXBXSJdoruXTLfOPkBsViEaIc/viewform" target="_blank" rel="noopener">Register</a>
    </div>
   </div>
-  <p class="note">Prices, venue details and early bird rates are on each registration form. Small groups, so please register in advance.</p>
-  <figure class="posters">
+  <p class="note">Prices, venue details and early bird rates are on each registration form. Registration is required in advance to join.</p>
+  <figure class="poster1">
    <img src="img/poster-uluwatu-2.jpg" alt="Momentum Contact Fundamentals Workshop poster, January 30–31, 2027, La Tribu, Uluwatu" loading="lazy">
-   <img src="img/poster-kpn-past.jpg" alt="Poster from a past Momentum Contact Fundamentals workshop in Koh Phangan" loading="lazy">
-   <figcaption>Uluwatu, January 30–31, 2027 · and a poster from a past edition in Koh Phangan</figcaption>
   </figure>
  </div>
 </section>
@@ -198,41 +207,21 @@ footer.site a{margin:0 10px}
     <li>Presence, touch &amp; attunement</li>
     <li>The art of playful improvising</li>
    </ul>
-   <div class="facts">
-    <span class="caps">Small group · 14 max</span>
-    <span class="caps">Beginners &amp; all levels</span>
-    <span class="caps">40+ editions since 2020</span>
-   </div>
   </div>
   <img src="img/more-than-contact.jpg" alt="The Momentum Contact Fundamentals Method: contact improvisation, dance improvisation, contemporary floorwork, bodywork, Qigong, authentic movement, creative improvisation, Bartenieff Fundamentals, and conversations around the dance" loading="lazy">
  </div>
 </section>
 
-<!-- SET 1: MOKSA UBUD 2024 -->
-<section style="padding-bottom:30px">
- <div class="wrap">
-  <span class="caps">Moksa, Ubud, Bali · 2024</span>
-  <h2>A preview of the dance</h2>
-  <p class="lead">Some moments from our workshop at Moksa in Ubud.</p>
- </div>
-</section>
-<div class="set">
- <div class="grid">
-  <img src="img/moksa-smile.jpg" alt="Two dancers back to back, laughing" loading="lazy">
-  <img src="img/moksa-circle.jpg" alt="Group sharing in a circle" loading="lazy">
-  <img src="img/moksa-floor.jpg" alt="Two dancers on the floor" loading="lazy">
-  <img src="img/moksa-standing.jpg" alt="Three dancers standing with eyes closed" loading="lazy">
-  <img src="img/moksa-backs.jpg" alt="Two dancers resting back to back on the floor" loading="lazy">
- </div>
-</div>
-
 <!-- VIDEO 2 -->
 <section id="preview" style="padding-top:40px">
  <div class="wrap">
-  <span class="caps">Uluwatu · 2024</span>
+  <span class="caps">Ubud · 2025</span>
   <h2>Here's a preview of our previous workshops in Bali</h2>
   <div class="video reel">
-   <iframe src="https://www.youtube-nocookie.com/embed/l4xso34UvC8?rel=0" title="Momentum Contact Fundamentals, Uluwatu 2024" loading="lazy" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+   <button class="cover" type="button" data-yt="VczUD0vkz5g" aria-label="Play video: Momentum Contact Fundamentals, Ubud 2025">
+    <img src="img/moksa-smile.jpg" alt="" loading="lazy" style="object-position:50% 50%">
+    <span class="play" aria-hidden="true"></span>
+   </button>
   </div>
  </div>
 </section>
@@ -248,7 +237,6 @@ footer.site a{margin:0 10px}
 </section>
 <div class="set">
  <div class="grid">
-  <img src="img/bdf-collage.jpg" alt="Collage of four photos from Bali Dance Festival" loading="lazy">
   <img src="img/bdf-talk.jpg" alt="Dancers sharing and laughing on the floor" loading="lazy">
   <img src="img/bdf-floor.jpg" alt="Aalia on the floor in a floorwork exercise" loading="lazy">
   <img src="img/bdf-aalia.jpg" alt="Aalia laughing while teaching at Bali Dance Festival" loading="lazy">
@@ -261,6 +249,15 @@ footer.site a{margin:0 10px}
   <img src="img/bdf-portrait.jpg" alt="A dancer with eyes closed, leaning on her partner" loading="lazy">
  </div>
 </div>
+
+<!-- FACTS -->
+<section class="band">
+ <div class="wrap">
+  <div class="fact"><span class="n">14</span><span class="t">dancers max, a small group</span></div>
+  <div class="fact"><span class="n">All</span><span class="t">levels, beginners welcome</span></div>
+  <div class="fact"><span class="n">40+</span><span class="t">editions since 2020</span></div>
+ </div>
+</section>
 
 <!-- TESTIMONIALS -->
 <section id="voices" style="padding-top:30px">
@@ -303,6 +300,7 @@ footer.site a{margin:0 10px}
  <div class="txt">
   <span class="caps">See you on the floor</span>
   <h2>Join the dance.</h2>
+  <p style="margin:14px auto 0">Registration is required in advance. Spaces are limited.</p>
   <div class="btns">
    <a class="btn" href="https://docs.google.com/forms/d/1SJ5_HTI0WN7t3HJVcbCqp7X5BZ2TaWALHrCgY2vQwaM/viewform" target="_blank" rel="noopener">Koh Phangan · Jan 9–10</a>
    <a class="btn" href="https://docs.google.com/forms/d/1o0MIXKJmFp9nAt_klKz9NuEGki5R59fUPZNBkQ9l99w/viewform" target="_blank" rel="noopener">Uluwatu · Jan 30–31</a>
@@ -385,5 +383,12 @@ footer.site a{margin:0 10px}
  <a href="https://training.momentum-contact.com/newsletter/">Newsletter</a>
 </footer>
 
+<script>
+document.querySelectorAll('.cover').forEach(function(b){b.addEventListener('click',function(){
+ var f=document.createElement('iframe');
+ f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&playsinline=1&rel=0';
+ f.title=b.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;
+ b.replaceWith(f);});});
+</script>
 </body>
 </html>
