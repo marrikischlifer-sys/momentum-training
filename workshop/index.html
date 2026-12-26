@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Momentum Contact Fundamentals Workshop</title>
+<meta name="description" content="A two-day contact improvisation intensive for beginners and all levels with Aalia Hashem. Koh Phangan, Uluwatu and Ubud, 2027.">
+<meta property="og:title" content="Momentum Contact Fundamentals Workshop">
+<meta property="og:description" content="Two days to learn the dance of contact. Koh Phangan Jan 9–10 · Uluwatu Jan 30–31 · Ubud Feb 20–21, 2027.">
+<meta property="og:image" content="https://training.momentum-contact.com/workshop/img/hero-lift.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e0d0b;--bg2:#171512;--ink:#f6f3ec;--cream:#eadfc4;--muted:#b9b2a4;--line:rgba(246,243,236,.18)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Jost",Arial,sans-serif;font-weight:300;font-size:18px;line-height:1.6}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3,.num,.btn,.cap{font-family:"Archivo",Arial Black,sans-serif}
+h1{font-weight:900;font-stretch:118%;font-size:clamp(40px,9vw,92px);line-height:.95;text-transform:uppercase;letter-spacing:-.01em}
+h2{font-weight:800;font-stretch:115%;font-size:clamp(30px,5.5vw,54px);line-height:1;text-transform:uppercase;margin-bottom:28px}
+h3{font-weight:700;font-stretch:110%;font-size:21px;line-height:1.2;text-transform:uppercase;color:var(--cream)}
+.cap{font-weight:600;font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:var(--cream)}
+.num{display:block;font-weight:700;font-size:13px;letter-spacing:.28em;color:var(--cream);margin-bottom:14px}
+section{padding:84px 0;border-top:1px solid var(--line)}
+.btn{display:inline-block;font-weight:700;font-size:14px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;padding:17px 28px;background:var(--cream);color:#14120f;border:1px solid var(--cream)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:rgba(246,243,236,.6)}
+/* hero */
+.hero{min-height:100svh;display:flex;align-items:flex-end;padding:120px 0 64px;
+ background:linear-gradient(180deg,rgba(14,13,11,.35),rgba(14,13,11,.55) 45%,rgba(14,13,11,.95)),url(img/hero-lift.jpg) center/cover;border-top:0}
+.hero .lede{font-size:clamp(18px,2.4vw,22px);max-width:620px;margin:22px 0 30px;color:var(--ink)}
+.hero .dates{font-family:"Archivo",sans-serif;font-weight:600;font-stretch:110%;letter-spacing:.08em;text-transform:uppercase;font-size:15px;color:var(--cream);margin-bottom:28px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+/* dates */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.card{background:var(--bg2);border:1px solid var(--line);padding:30px 26px;display:flex;flex-direction:column;gap:10px}
+.card .when{font-family:"Archivo",sans-serif;font-weight:900;font-stretch:118%;font-size:34px;line-height:1;text-transform:uppercase}
+.card .where{font-family:"Archivo",sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cream);font-size:15px}
+.card p{color:var(--muted);font-size:16px;flex:1}
+.card .btn{text-align:center;margin-top:10px}
+.note{color:var(--muted);font-size:15px;margin-top:20px}
+/* lists */
+.list{list-style:none;counter-reset:n;display:grid;gap:0}
+.list li{counter-increment:n;display:grid;grid-template-columns:56px 1fr;gap:6px;padding:20px 0;border-bottom:1px solid var(--line)}
+.list li::before{content:counter(n,decimal-leading-zero);font-family:"Archivo",sans-serif;font-weight:700;color:var(--cream);font-size:15px;padding-top:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.two img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.who div{border:1px solid var(--line);padding:24px}
+.who p{color:var(--muted);font-size:16px;margin-top:8px}
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:280px;gap:8px}
+.gallery img{width:100%;height:100%;object-fit:cover}
+.w2{grid-column:span 2}.w4{grid-column:span 4}.w6{grid-column:span 6;grid-row:span 2}
+.video{position:relative;aspect-ratio:16/9;background:#000}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+/* quotes */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+blockquote{background:var(--bg2);border:1px solid var(--line);padding:30px 26px;font-size:18px}
+blockquote footer{margin-top:16px;font-family:"Archivo",sans-serif;font-weight:600;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--cream)}
+.faq details{border-bottom:1px solid var(--line);padding:20px 0}
+.faq summary{cursor:pointer;font-family:"Archivo",sans-serif;font-weight:700;font-stretch:110%;text-transform:uppercase;font-size:17px;list-style:none}
+.faq summary::after{content:"+";float:right;color:var(--cream)}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--muted);margin-top:10px}
+.final{text-align:center;background:linear-gradient(rgba(14,13,11,.7),rgba(14,13,11,.85)),url(img/group.jpg) center/cover;padding:110px 0}
+.final .row{justify-content:center;margin-top:28px}
+footer.site{padding:40px 0 60px;color:var(--muted);font-size:15px;text-align:center;border-top:1px solid var(--line)}
+footer.site a{color:var(--cream);text-decoration:none;margin:0 8px;white-space:nowrap}
+@media (max-width:760px){
+ section{padding:64px 0}
+ .two{grid-template-columns:1fr;gap:28px}
+ .gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:220px}
+ .w4,.w6{grid-column:span 2}.w6{grid-row:span 1}.w2{grid-column:span 1}
+ .btn{width:100%;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="wrap">
+  <div class="cap">Momentum Contact · with Aalia Hashem</div>
+  <h1 style="margin-top:18px">Momentum Contact Fundamentals</h1>
+  <p class="lede">A two-day contact improvisation intensive for beginners and all levels. Learn to roll, fall, share weight and fly with a partner, safely and playfully.</p>
+  <p class="dates">Koh Phangan Jan 9–10 · Uluwatu Jan 30–31 · Ubud Feb 20–21, 2027</p>
+  <div class="row"><a class="btn" href="#dates">See dates &amp; register</a><a class="btn ghost" href="#videos">Watch the videos</a></div>
+ </div>
+</header>
+
+<section id="dates">
+ <div class="wrap">
+  <span class="num">01</span>
+  <h2>Upcoming workshops</h2>
+  <div class="cards">
+   <div class="card">
+    <div class="when">Jan 9–10</div>
+    <div class="where">Koh Phangan, Thailand</div>
+    <p>Saturday and Sunday, 11 am–5 pm, in a beautiful new, big, air-conditioned space.</p>
+    <a class="btn" href="https://docs.google.com/forms/d/1SJ5_HTI0WN7t3HJVcbCqp7X5BZ2TaWALHrCgY2vQwaM/viewform" target="_blank" rel="noopener">Register</a>
+   </div>
+   <div class="card">
+    <div class="when">Jan 30–31</div>
+    <div class="where">Uluwatu, Bali</div>
+    <p>Saturday and Sunday at La Tribu, one of our longtime homes for Momentum.</p>
+    <a class="btn" href="https://docs.google.com/forms/d/1o0MIXKJmFp9nAt_klKz9NuEGki5R59fUPZNBkQ9l99w/viewform" target="_blank" rel="noopener">Register</a>
+   </div>
+   <div class="card">
+    <div class="when">Feb 20–21</div>
+    <div class="where">Ubud, Bali</div>
+    <p>Saturday and Sunday in central Ubud.</p>
+    <a class="btn" href="https://docs.google.com/forms/d/1s0t_81JmbdxO_oUaGmmXBXSJdoruXTLfOPkBsViEaIc/viewform" target="_blank" rel="noopener">Register</a>
+   </div>
+  </div>
+  <p class="note">Prices, venue details and early bird rates are on each registration form. Spaces are limited, so please register in advance.</p>
+ </div>
+</section>
+
+<section>
+ <div class="wrap two">
+  <div>
+   <span class="num">02</span>
+   <h2>Sound familiar?</h2>
+   <ol class="list">
+    <li>You've been to a few jams and want more structure and skills.</li>
+    <li>You have a story that "I can't dance", and you want to move past it.</li>
+    <li>You come from yoga, martial arts or bodywork and you're curious about moving with a partner.</li>
+    <li>You want to feel safe with touch, and learn how to give and receive weight.</li>
+   </ol>
+   <p style="margin-top:22px">Then this weekend is for you.</p>
+  </div>
+  <img src="img/listening.jpg" alt="Dancers sitting and listening under a thatched roof in Uluwatu" >
+ </div>
+</section>
+
+<section>
+ <div class="wrap two">
+  <img src="img/counterbalance.jpg" alt="Two dancers in a counterbalance, holding hands" >
+  <div>
+   <span class="num">03</span>
+   <h2>What you'll learn</h2>
+   <ol class="list">
+    <li>The small dance: listening, presence and moving at the speed of attention.</li>
+    <li>Rolling point of contact, the heart of the dance.</li>
+    <li>Falling, rolling and floorwork, so the ground becomes your friend.</li>
+    <li>Sharing weight, counterbalance and the first steps into lifts.</li>
+    <li>Consent, safety and how to enjoy a contact jam.</li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <span class="num">04</span>
+  <h2>Who it's for</h2>
+  <div class="who">
+   <div><h3>Beginners</h3><p>No dance experience needed. We build every skill step by step.</p></div>
+   <div><h3>Dancers</h3><p>Bring structure and new tools into your improvisation.</p></div>
+   <div><h3>Yoga &amp; body practices</h3><p>Take your practice off the mat and into relationship.</p></div>
+   <div><h3>The curious</h3><p>Come alone. No partner needed, you'll dance with everyone.</p></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <span class="num">05</span>
+  <h2>Inside the weekend</h2>
+  <div class="gallery">
+   <img class="w4" src="img/hands-on.jpg" alt="Hands-on bodywork during the workshop" >
+   <img class="w2" src="img/joy.jpg" alt="A dancer laughing mid-movement" >
+   <img class="w2" src="img/bw-touch.jpg" alt="Black and white photo of a hand-to-hand exercise on the floor" >
+   <img class="w4" src="img/spiral.jpg" alt="A dancer spiralling while holding a partner's hand" >
+   <img class="w6" src="img/bw-stretch.jpg" alt="Black and white photo of two dancers stretching together" >
+  </div>
+ </div>
+</section>
+
+<section id="videos">
+ <div class="wrap">
+  <span class="num">06</span>
+  <h2>What it looks like</h2>
+  <p style="margin-bottom:26px;color:var(--muted)">Clips from past Momentum workshops in Bali and Thailand.</p>
+  <div class="video"><iframe src="https://www.youtube.com/embed/videoseries?list=PLq1tsj3ASi9NifOkoeqa4veN2fmUGNv08" title="Momentum workshop videos"  allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <span class="num">07</span>
+  <h2>What dancers say</h2>
+  <div class="quotes">
+   <blockquote>"I was afraid of touch and I overcame that. You made me and everyone feel safe."<footer>Nina · Yoga teacher, Italy</footer></blockquote>
+   <blockquote>"Thank you for this beautiful workshop! I can honestly say that it has already changed my life and I am beyond happy."<footer>Daria · Yoga teacher, Poland</footer></blockquote>
+   <blockquote>"Great that you offer structure. After ten years of contact, there's some new things in here."<footer>Michael · Dance teacher, USA / Bali</footer></blockquote>
+   <blockquote>"As a visual artist, it was a special opportunity to sink into my body, collaborate with others and get out of my head. Aalia's teaching style was super approachable, playful and enjoyable."<footer>Jordan · Visual artist, USA / Thailand</footer></blockquote>
+   <blockquote>"Her sensitivity to the group's needs allowed me to keep going through points of exhaustion or overstimulation. This contributed to the accessibility of this practice for beginners such as myself."<footer>Allistair · Salt Spring Island, Canada</footer></blockquote>
+   <blockquote>"I'm deeply touched by your presence and by the softness, gentleness, and sense of air and spaciousness you bring into the space."<footer>Ines · Dance teacher, Germany</footer></blockquote>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap two">
+  <div>
+   <span class="num">08</span>
+   <h2>Your teacher</h2>
+   <p>Aalia Hashem has taught contact improvisation in Asia for 7 years, with 45+ Momentum workshops since 2020 in Bali, Thailand and Canada, plus festivals like Bali Dance Festival. She trained with EDAM Dance in Canada and Contact Beyond Contact in Bali, and has learned from around 50 contact teachers.</p>
+   <p style="margin-top:16px">Her teaching is playful, structured and safe: big-hearted, step by step, and always about connection.</p>
+   <p style="margin-top:22px"><a href="https://instagram.com/momentumcontact" target="_blank" rel="noopener" style="color:var(--cream)">@momentumcontact</a></p>
+  </div>
+  <img src="img/bw-floor.jpg" alt="Black and white photo of two dancers rolling on the floor"  style="aspect-ratio:3/2">
+ </div>
+</section>
+
+<section class="faq">
+ <div class="wrap">
+  <span class="num">09</span>
+  <h2>Questions</h2>
+  <details><summary>Do I need experience?</summary><p>No. The workshop is built for beginners, and experienced dancers find new depth in the fundamentals.</p></details>
+  <details><summary>Do I need a partner?</summary><p>No. Come on your own. We change partners throughout the weekend.</p></details>
+  <details><summary>What should I wear?</summary><p>Comfortable clothes you can roll on the floor in. Long pants and a t-shirt that covers your shoulders are best. Bring water and layers.</p></details>
+  <details><summary>How much is it?</summary><p>Prices and early bird rates are on each registration form.</p></details>
+  <details><summary>Something else?</summary><p>Message Aalia on Instagram <a href="https://instagram.com/momentumcontact" target="_blank" rel="noopener" style="color:var(--cream)">@momentumcontact</a> or join the <a href="https://chat.whatsapp.com/EOpcMdrB6W5CbeIYBSzvNW" target="_blank" rel="noopener" style="color:var(--cream)">WhatsApp group</a>.</p></details>
+ </div>
+</section>
+
+<section class="final">
+ <div class="wrap">
+  <div class="cap">Join the dance</div>
+  <h2 style="margin-top:16px">Save your spot</h2>
+  <div class="row">
+   <a class="btn" href="https://docs.google.com/forms/d/1SJ5_HTI0WN7t3HJVcbCqp7X5BZ2TaWALHrCgY2vQwaM/viewform" target="_blank" rel="noopener">Koh Phangan · Jan 9–10</a>
+   <a class="btn" href="https://docs.google.com/forms/d/1o0MIXKJmFp9nAt_klKz9NuEGki5R59fUPZNBkQ9l99w/viewform" target="_blank" rel="noopener">Uluwatu · Jan 30–31</a>
+   <a class="btn" href="https://docs.google.com/forms/d/1s0t_81JmbdxO_oUaGmmXBXSJdoruXTLfOPkBsViEaIc/viewform" target="_blank" rel="noopener">Ubud · Feb 20–21</a>
+  </div>
+ </div>
+</section>
+
+<footer class="site">
+ <div class="wrap">
+  <a href="https://momentum-contact.com">momentum-contact.com</a>
+  <a href="https://training.momentum-contact.com/newsletter/">Newsletter</a>
+  <a href="https://chat.whatsapp.com/EOpcMdrB6W5CbeIYBSzvNW">WhatsApp group</a>
+  <a href="https://momentum-contact.com/training">Facilitator training</a>
+  <a href="https://contactbody.ca">Contact Body</a>
+  <p style="margin-top:18px">Momentum Contact · Aalia Hashem</p>
+ </div>
+</footer>
+</body>
+</html>
