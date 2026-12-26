@@ -43,9 +43,14 @@ p+p{margin-top:16px}
 /* hero */
 .hero{padding:54px 0 70px;text-align:center}
 .hero .caps{display:block}
-.hero h1{font-size:clamp(46px,12.5vw,112px);margin:18px 0 6px;letter-spacing:.01em}
+.hero h1{margin:22px 0 0}
 .hero .sub{font-family:var(--serif);font-style:italic;font-size:clamp(20px,4.6vw,30px);color:var(--tan)}
 .video{position:relative;aspect-ratio:16/9;width:100%;background:#000;margin:36px 0 0}
+.video.reel{aspect-ratio:9/16;max-width:380px;margin-left:auto;margin-right:auto}
+.wordmark{width:min(100%,560px);margin:0 auto}
+.solo{margin:0}.solo img{width:100%;max-height:90vh;object-fit:cover}
+.about a:not(.btn),.faq a{color:var(--tan)}
+.news{border-top:1px solid rgba(234,223,196,.15)}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .join{margin-top:40px}
 .join h2{font-size:clamp(38px,9vw,76px);margin:0}
@@ -137,20 +142,13 @@ footer.site a{margin:0 10px}
 <!-- HERO -->
 <header class="hero">
  <div class="wrap">
-  <span class="caps">Contact improvisation fundamentals workshop</span>
-  <h1>Momentum <em>Contact</em></h1>
-  <p class="sub">Come play &amp; learn the basics of contact improv dance</p>
-  <div class="video">
-   <iframe src="https://www.youtube-nocookie.com/embed/VczUD0vkz5g?rel=0" title="Momentum Contact Fundamentals, Ubud 2025" loading="lazy" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-  </div>
-  <div class="join">
-   <h2>Join the dance. <em>Save your spot.</em></h2>
-   <p class="dates">Koh Phangan <span>· Jan 9–10</span><br>Uluwatu <span>· Jan 30–31</span><br>Ubud <span>· Feb 20–21</span></p>
-   <a class="btn" href="#dates">Register</a>
+  <span class="caps">Contact improvisation fundamentals</span>
+  <h1><img class="wordmark" src="img/momentum-wordmark.png" alt="Momentum" width="1237" height="702"></h1>
+  <div class="video reel">
+   <iframe src="https://www.youtube-nocookie.com/embed/VczUD0vkz5g?rel=0" title="Momentum Contact Fundamentals, Ubud 2025" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
   </div>
  </div>
 </header>
-
 <!-- DATES -->
 <section id="dates">
  <div class="wrap">
@@ -179,7 +177,8 @@ footer.site a{margin:0 10px}
   <p class="note">Prices, venue details and early bird rates are on each registration form. Small groups, so please register in advance.</p>
   <figure class="posters">
    <img src="img/poster-uluwatu-2.jpg" alt="Momentum Contact Fundamentals Workshop poster, January 30–31, 2027, La Tribu, Uluwatu" loading="lazy">
-   <img src="img/poster-uluwatu-1.jpg" alt="Momentum Contact Fundamentals poster, January 30–31, 2027, Uluwatu, Bali" loading="lazy">
+   <img src="img/poster-kpn-past.jpg" alt="Poster from a past Momentum Contact Fundamentals workshop in Koh Phangan" loading="lazy">
+   <figcaption>Uluwatu, January 30–31, 2027 · and a poster from a past edition in Koh Phangan</figcaption>
   </figure>
  </div>
 </section>
@@ -197,11 +196,11 @@ footer.site a{margin:0 10px}
     <li>Lifts &amp; surfing</li>
     <li>Safe falling</li>
     <li>Presence, touch &amp; attunement</li>
-    <li><em>The art of playful improvising</em></li>
+    <li>The art of playful improvising</li>
    </ul>
    <div class="facts">
     <span class="caps">Small group · 14 max</span>
-    <span class="caps">All levels welcome</span>
+    <span class="caps">Beginners &amp; all levels</span>
     <span class="caps">40+ editions since 2020</span>
    </div>
   </div>
@@ -209,21 +208,21 @@ footer.site a{margin:0 10px}
  </div>
 </section>
 
-<!-- SET 1: MOXA UBUD 2024 -->
-<section class="bleed">
- <img src="img/moxa-clap.jpg" alt="Dancers sitting in a circle clapping at Moxa, Ubud" loading="lazy">
- <div class="txt">
-  <span class="caps">Moxa, Ubud · 2024</span>
-  <h2>Come as you are.</h2>
+<!-- SET 1: MOKSA UBUD 2024 -->
+<section style="padding-bottom:30px">
+ <div class="wrap">
+  <span class="caps">Moksa, Ubud, Bali · 2024</span>
+  <h2>A preview of <em>the dance</em></h2>
+  <p class="lead">Some moments from our workshop at Moksa in Ubud.</p>
  </div>
 </section>
 <div class="set">
  <div class="grid">
-  <img src="img/moxa-smile.jpg" alt="Two dancers back to back, laughing" loading="lazy">
-  <img src="img/moxa-circle.jpg" alt="Group sharing in a circle" loading="lazy">
-  <img src="img/moxa-floor.jpg" alt="Two dancers on the floor" loading="lazy">
-  <img src="img/moxa-standing.jpg" alt="Three dancers standing with eyes closed" loading="lazy">
-  <img src="img/moxa-backs.jpg" alt="Two dancers resting back to back on the floor" loading="lazy">
+  <img src="img/moksa-smile.jpg" alt="Two dancers back to back, laughing" loading="lazy">
+  <img src="img/moksa-circle.jpg" alt="Group sharing in a circle" loading="lazy">
+  <img src="img/moksa-floor.jpg" alt="Two dancers on the floor" loading="lazy">
+  <img src="img/moksa-standing.jpg" alt="Three dancers standing with eyes closed" loading="lazy">
+  <img src="img/moksa-backs.jpg" alt="Two dancers resting back to back on the floor" loading="lazy">
  </div>
 </div>
 
@@ -232,26 +231,12 @@ footer.site a{margin:0 10px}
  <div class="wrap">
   <span class="caps">Uluwatu · 2024</span>
   <h2>Here's a preview of our previous <em>workshops in Bali</em></h2>
-  <div class="video">
+  <div class="video reel">
    <iframe src="https://www.youtube-nocookie.com/embed/l4xso34UvC8?rel=0" title="Momentum Contact Fundamentals, Uluwatu 2024" loading="lazy" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
   </div>
  </div>
 </section>
 
-<!-- SET 2: FLOW 60 -->
-<section class="bleed">
- <img src="img/flow-group.jpg" alt="Dancers laughing together at the Flow 60 retreat" loading="lazy" style="object-position:50% 40%">
- <div class="txt">
-  <span class="caps">Flow 60 retreat with Mike Chang · 2026</span>
-  <h2>Play is the <em>practice.</em></h2>
- </div>
-</section>
-<div class="set light">
- <div class="grid" style="padding-top:10px">
-  <img src="img/flow-laugh.jpg" alt="Aalia laughing with a dancer in a partner exercise" loading="lazy">
-  <img src="img/flow-pull.jpg" alt="Two dancers in a counterbalance on a white floor" loading="lazy">
- </div>
-</div>
 
 <!-- SET 3: BALI DANCE FESTIVAL -->
 <section class="bleed">
@@ -264,7 +249,6 @@ footer.site a{margin:0 10px}
 <div class="set">
  <div class="grid">
   <img src="img/bdf-collage.jpg" alt="Collage of four photos from Bali Dance Festival" loading="lazy">
-  <img src="img/bdf-arms.jpg" alt="Two dancers moving arm to arm with eyes closed" loading="lazy">
   <img src="img/bdf-talk.jpg" alt="Dancers sharing and laughing on the floor" loading="lazy">
   <img src="img/bdf-floor.jpg" alt="Aalia on the floor in a floorwork exercise" loading="lazy">
  </div>
@@ -291,18 +275,33 @@ footer.site a{margin:0 10px}
 
 <!-- ABOUT -->
 <section class="about" id="aalia">
- <div class="wrap about-grid">
-  <img src="img/flow-teach.jpg" alt="Aalia teaching a partner exercise at the Flow 60 retreat" loading="lazy">
+ <div class="narrow">
   <div>
    <span class="caps">Your teacher</span>
    <h2>Aalia <em>Hashem</em></h2>
    <p class="lead">Aalia is a Canadian dance artist and facilitator who has taught contact improvisation across Bali, Thailand and Canada since 2019.</p>
    <p>She has been dancing for over 25 years: six years of competitive hip hop as a teenager, then swing and fusion, contemporary, burlesque and feminine dance in her twenties, before finding contact improvisation in her thirties. She trained with EDAM Dance Company in Canada and Contact Beyond Contact in Bali, and has learned from around fifty contact teachers.</p>
    <p>Since 2020 she has led over 40 editions of this workshop, along with private retreats and festival classes for rooms of up to 70 people, at Bali Dance Festival, Bali Bloom and the Georgia Silent Contact Festival. She also teaches Kundalini Hatha yoga, Qigong and meditation, and is trained in leadership and facilitation.</p>
-   <p>Her classes are known for being playful, clear and safe, with room for every body. She hosts the Faces of CI podcast and created the online course Contact Body.</p>
+   <p>Her classes are known for being playful, clear and safe, with room for every body. She hosts the <a href="https://open.spotify.com/show/3OeuluBhg2ISpcxSTWGEv5" target="_blank" rel="noopener">Faces of CI podcast</a> and created the online course <a href="https://contactbody.ca" target="_blank" rel="noopener">Contact Body</a>.</p>
+   <p><a class="btn ghost" href="https://aaliadances.com" target="_blank" rel="noopener" style="margin-top:12px">Visit aaliadances.com</a></p>
   </div>
  </div>
 </section>
+
+<!-- FINAL -->
+<section class="bleed final">
+ <img src="img/moksa-group.jpg" alt="Workshop group photo at Moksa, Ubud" loading="lazy" style="object-position:50% 35%">
+ <div class="txt">
+  <span class="caps">See you on the floor</span>
+  <h2>Join the <em>dance.</em></h2>
+  <div class="btns">
+   <a class="btn" href="https://docs.google.com/forms/d/1SJ5_HTI0WN7t3HJVcbCqp7X5BZ2TaWALHrCgY2vQwaM/viewform" target="_blank" rel="noopener">Koh Phangan · Jan 9–10</a>
+   <a class="btn" href="https://docs.google.com/forms/d/1o0MIXKJmFp9nAt_klKz9NuEGki5R59fUPZNBkQ9l99w/viewform" target="_blank" rel="noopener">Uluwatu · Jan 30–31</a>
+   <a class="btn" href="https://docs.google.com/forms/d/1s0t_81JmbdxO_oUaGmmXBXSJdoruXTLfOPkBsViEaIc/viewform" target="_blank" rel="noopener">Ubud · Feb 20–21</a>
+  </div>
+ </div>
+</section>
+
 
 <!-- FAQ -->
 <section class="faq" id="faq">
@@ -322,6 +321,9 @@ footer.site a{margin:0 10px}
  </div>
 </section>
 
+
+<!-- PHOTO -->
+<figure class="solo"><img src="img/flow-teach.jpg" alt="Aalia teaching a partner exercise" loading="lazy"></figure>
 <!-- REACH OUT -->
 <section id="contact" style="padding-top:20px">
  <div class="wrap">
@@ -357,20 +359,17 @@ footer.site a{margin:0 10px}
  </div>
 </section>
 
-<!-- FINAL -->
-<section class="bleed final">
- <img src="img/moxa-group.jpg" alt="Workshop group photo at Moxa, Ubud" loading="lazy" style="object-position:50% 35%">
- <div class="txt">
-  <span class="caps">See you on the floor</span>
-  <h2>Join the <em>dance.</em></h2>
-  <div class="btns">
-   <a class="btn" href="https://docs.google.com/forms/d/1SJ5_HTI0WN7t3HJVcbCqp7X5BZ2TaWALHrCgY2vQwaM/viewform" target="_blank" rel="noopener">Koh Phangan · Jan 9–10</a>
-   <a class="btn" href="https://docs.google.com/forms/d/1o0MIXKJmFp9nAt_klKz9NuEGki5R59fUPZNBkQ9l99w/viewform" target="_blank" rel="noopener">Uluwatu · Jan 30–31</a>
-   <a class="btn" href="https://docs.google.com/forms/d/1s0t_81JmbdxO_oUaGmmXBXSJdoruXTLfOPkBsViEaIc/viewform" target="_blank" rel="noopener">Ubud · Feb 20–21</a>
-  </div>
+
+
+<!-- NEWSLETTER -->
+<section class="news">
+ <div class="narrow" style="text-align:center">
+  <span class="caps">Stay in the loop</span>
+  <h2>Join the <em>newsletter</em></h2>
+  <p class="lead">New workshop dates, jams, trainings and stories from the dance floor. About one email a week.</p>
+  <p style="margin-top:28px"><a class="btn" href="https://training.momentum-contact.com/newsletter/">Sign up</a></p>
  </div>
 </section>
-
 <footer class="site">
  <a href="https://momentum-contact.com">momentum-contact.com</a>
  <a href="https://instagram.com/momentumcontact" target="_blank" rel="noopener">Instagram</a>
